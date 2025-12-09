@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bootstrap 4 Offline with Custom CSS</title>
+
+    <!-- Offline Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+	<style>
+		img{
+			height: 400px;
+			width:700px;
+		}
+	</style>
+
+
+</head>
+<body>
+
+    <div class="container mt-5">
+
+        <h1 class="text-center custom-heading mb-4">
+            Bootstrap 4 + Custom CSS Working!
+        </h1>
+
+        <div class="custom-box">
+            <p class="lead">
+                This box is styled using <strong>your own CSS</strong> + Bootstrap classes.
+            </p >
+			
+			<p id="txt">
+			
+			</p>
+            <button class="btn btn-success" id="btn">
+                Bootstrap Button
+            </button>
+        </div>
+
+    </div>
+	
+	<div class="container mt-5" >
+		<img src="image/photo1.jpg" id="img"/><br><br>
+			<button class="btn btn-success" id="hide">Hide</button>
+			<button  class="btn btn-success" id="show">Show</button>
+			<button   class="btn btn-success" id="toggle">Toggle</button>
+	<div>
+	
+	 <!-- Offline Jquery -->
+
+	<script src="jquery-3.5.1.slim.min.js"></script>
+
+    <!-- Offline Bootstrap 4 JS -->
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+	
+	<script>
+		$(document).ready(function() {
+			
+				$("#btn").click(function(){
+				
+					$("#txt").text("jQuery is working perfectly!");
+					});
+					
+				
+			});
+			
+		$(document).ready(function() {
+			
+			$("#hide").click(function(){
+			
+				$("#img").hide(1000);
+				
+				});
+				
+			});	
+			
+		$(document).ready(function() {
+			
+			$("#show").click(function(){
+			
+				$("#img").show(1000);
+				
+				});
+				
+			});
+			
+		$(document).ready(function() {
+			
+			$("#toggle").click(function(){
+			
+				$("#img").toggle(1000);
+				
+				});
+				
+			});
+		</script>
+</body>
+</html>
